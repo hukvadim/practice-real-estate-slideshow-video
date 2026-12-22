@@ -1,0 +1,13 @@
+id,room,file,source
+1,Вхід,images/IMG_01.png,training illustration
+2,Коридор,images/IMG_02.png,training illustration
+3,Вітальня — загальний вигляд,images/IMG_03.png,training illustration
+4,Вітальня — диван,images/IMG_04.png,training illustration
+5,Кухня — загальний вигляд,images/IMG_05.png,training illustration
+6,Кухня — стіл,images/IMG_06.png,training illustration
+7,Спальня — загальний вигляд,images/IMG_07.png,training illustration
+8,Спальня — шафа,images/IMG_08.png,training illustration
+9,Дитячий куточок у вітальні,images/IMG_09.png,training illustration
+10,Санвузол,images/IMG_10.png,training illustration
+11,Балкон,images/IMG_11.png,training illustration
+12,Вид з вікна,images/IMG_12.png,training illustration

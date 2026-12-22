@@ -1,0 +1,13 @@
+{
+  "fictional": true,
+  "city": "Харків",
+  "district": "Салтівка",
+  "rooms": 2,
+  "area_m2": 52,
+  "floor": 4,
+  "floors": 9,
+  "price_usd": 74500,
+  "furniture": "залишається",
+  "finish": "євроремонт (навчальна умова)",
+  "contact": null
+}
